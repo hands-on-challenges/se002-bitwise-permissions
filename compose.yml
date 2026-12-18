@@ -1,0 +1,10 @@
+services:
+  lab:
+    build:
+      context: .
+      dockerfile: Containerfile
+    volumes:
+      - .:/lab:Z
+    working_dir: /lab
+    tty: true
+    stdin_open: true
